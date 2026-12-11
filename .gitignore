@@ -1,0 +1,21 @@
+# Proteus workspace and backups
+*.workspace
+*.pdsbak
+
+# Keil personal settings and backups
+*.uvopt
+*.uvgui*
+*.bak
+
+# Intermediate build output (keep supplied firmware)
+**/build/*
+!**/build/*.hex
+*.obj
+*.lst
+*.lnp
+*.m51
+*.plg
+
+# Operating system files
+Thumbs.db
+.DS_Store

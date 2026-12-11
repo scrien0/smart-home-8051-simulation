@@ -1,0 +1,5 @@
+# Preserve legacy GBK source bytes and packaged project files.
+*.c -text
+*.hex -text
+*.pdsprj binary
+*.png binary
